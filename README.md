@@ -13,17 +13,6 @@ Explore a seeded world, build a redstone farm, or invite friends into your save.
 
 For a quick first build, try **Creative** with a **Superflat** world. Press **E** to find blocks, put them on your hotbar, and use the number keys to switch materials. For a longer adventure, start in **Survival** and gather wood before nightfall.
 
-## What you can do
-
-| Play style | Things to try |
-| --- | --- |
-| Explore | Follow a treasure map, search a shipwreck, find a lush cave, or visit a village. |
-| Survive | Grow food, smelt ore, trade with villagers, enchant tools, and brew potions. |
-| Build | Combine stairs, slabs, copper, stained glass, banners, and signs. Light the build and see how it looks at night. |
-| Automate | Move items through hoppers, trigger pistons with observers, or feed ingredients into a crafter. |
-| Travel | Ride a horse, cross an ocean by boat, build a minecart line, or glide with elytra. |
-| Progress | Enter the Nether, explore a fortress, find a stronghold, and take on the Ender Dragon. |
-
 ## Controls
 
 These are the default bindings. You can change them under **Options → Controls**.
