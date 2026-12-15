@@ -1,0 +1,174 @@
+# Blockcraft load order.
+# The build joins these files top to bottom into one page. A file can use and hook into (wrap) anything listed above
+# it, so the order matters: core systems come first, then the features that plug into them. Every .js file under
+# src/shared and src/game must be listed exactly once (the build stops and says which one is missing or extra).
+
+[shared]  # runs in the page and in the world-generation worker
+# core, blocks, terrain
+shared/core/util.js
+shared/core/noise.js
+shared/blocks/block-registry.js
+shared/worldgen/biomes.js
+shared/worldgen/terrain.js
+shared/core/chunk-light.js
+shared/core/worker-entry.js
+shared/worldgen/terrain-v2.js
+# the End, structures, the Nether, biomes and their features
+shared/worldgen/end/end-terrain.js
+shared/worldgen/structures/fortresses-and-strongholds.js
+shared/worldgen/end/end-cities.js
+shared/worldgen/nether/nether-forests.js
+shared/worldgen/nether/bastions.js
+shared/worldgen/structures/overworld-structures.js
+shared/worldgen/ocean-and-cave-life.js
+shared/worldgen/cherry-mangrove-deep-dark.js
+shared/worldgen/mushroom-fields-wells-fossils.js
+shared/worldgen/plants.js
+shared/worldgen/nether/nether-gold-ore.js
+shared/worldgen/powder-snow.js
+shared/worldgen/icebergs.js
+
+[game]  # runs in the page only
+# the engine and the base game
+game/core/page-snapshot.js
+game/items/item-registry.js
+game/render/textures.js
+game/engine/math.js
+game/engine/mesher.js
+game/engine/block-models.js
+game/engine/dimension.js
+game/engine/renderer.js
+game/engine/world.js
+game/blocks/block-logic.js
+game/blocks/redstone/redstone.js
+game/entities/entity.js
+game/entities/player.js
+game/entities/items-tnt-arrows-xp.js
+game/mobs/mobs.js
+game/core/saves.js
+game/audio/sound.js
+game/render/icons.js
+game/core/game.js
+game/core/feature-kit.js
+game/ui/hud-basic.js
+game/ui/ui.js
+game/core/commands.js
+# the imported pack, containers, enchanting, vehicles
+game/vanilla-assets/asset-import.js
+game/mobs/spawners-endermen-slimes-witches-drowned.js
+game/blocks/redstone/hoppers-dispensers-comparators-observers.js
+game/entities/minecarts-and-boats.js
+game/items/enchanting.js
+game/vanilla-assets/models-and-blockstates.js
+game/vanilla-assets/item-models.js
+game/vanilla-assets/container-screens.js
+game/vanilla-assets/sounds-json.js
+game/vanilla-assets/font.js
+game/vanilla-assets/entity-textures.js
+game/vanilla-assets/enchanting-book.js
+# the Java-style screens and HUD
+game/ui/gui-framework.js
+game/ui/screens.js
+game/ui/options.js
+game/ui/keybinds-and-stats.js
+game/ui/screen-support.js
+game/ui/hud.js
+game/ui/creative-inventory-and-chat.js
+game/ui/options-wiring.js
+game/engine/context-loss.js
+# multiplayer and sound
+game/net/transport.js
+game/net/host.js
+game/net/client.js
+game/net/screens.js
+game/audio/sound-events.js
+game/audio/sound-hooks.js
+game/net/server-names.js
+game/net/safety.js
+game/engine/held-light.js
+# villages, the End, mobs, items and world features (each builds on what is above it)
+game/villages/job-sites-and-bell.js
+game/villages/villagers.js
+game/villages/trading.js
+game/villages/iron-golem.js
+game/villages/trade-items.js
+game/world/end/end-dimension.js
+game/world/end/ender-dragon.js
+game/world/fortresses-and-strongholds.js
+game/world/end/end-cities.js
+game/ui/credits.js
+game/items/heads-shulker-boxes-fireworks.js
+game/mobs/mob-kit.js
+game/mobs/wolves-and-cats.js
+game/mobs/horses-donkeys-llamas-camels.js
+game/mobs/nether-mobs.js
+game/mobs/zombie-villagers-phantoms-breezes-armadillos.js
+game/items/brewing.js
+game/items/fishing.js
+game/items/enchantments-and-crossbow.js
+game/blocks/workstations.js
+game/items/armor.js
+game/items/books-and-lecterns.js
+game/items/maps-compasses-clocks.js
+game/blocks/banners-frames-leads.js
+game/blocks/storage/double-chests-shields-cart-kinds.js
+game/world/nether/nether-forests.js
+game/world/overworld/structures.js
+game/core/keyboard-look.js
+game/render/spawner-mob.js
+game/render/shield-banner-patterns.js
+game/ui/advancements.js
+# later additions
+game/world/nether/soul-sand-basalt-striders.js
+game/blocks/decorated-pots.js
+game/world/overworld/ocean-ruins-swamp-huts.js
+game/world/overworld/ocean-life.js
+game/world/overworld/cave-blocks.js
+game/world/nether/soul-lights-anchor-lodestone-spears.js
+game/blocks/copper.js
+game/world/overworld/dripstone-drips.js
+game/items/spear-lunge.js
+game/mobs/mobs-with-spears.js
+game/world/overworld/cherry-mangrove-sculk.js
+game/world/overworld/pale-garden-bamboo-copper-lights.js
+game/blocks/waterlogging.js
+game/world/overworld/mushrooms-and-mycelium.js
+game/world/overworld/desert-wells.js
+game/import/java-worlds.js
+game/blocks/stripping-and-wood.js
+game/entities/bamboo-raft.js
+game/blocks/storage/copper-chests.js
+game/blocks/redstone/crafter-slot-toggles.js
+game/blocks/waterlogged-water-flow.js
+game/blocks/plants-and-farming.js
+game/blocks/signs.js
+game/core/boot.js
+game/blocks/building-block-sets.js
+# redstone and utility blocks
+game/blocks/redstone/sculk-vibrations.js
+game/blocks/redstone/note-blocks.js
+game/blocks/jukebox-and-music-discs.js
+game/blocks/redstone/daylight-detectors.js
+game/blocks/redstone/target-blocks.js
+game/blocks/redstone/weighted-pressure-plates.js
+game/blocks/storage/trapped-and-ender-chests.js
+game/blocks/chiseled-bookshelves.js
+game/blocks/redstone/comparator-inputs.js
+game/blocks/redstone/repeater-locking-and-pistons.js
+game/blocks/redstone/bells-wire-and-sound-sets.js
+# candles, bundles, shelves, chest boats
+game/blocks/candles.js
+game/items/bundles.js
+game/blocks/shelves.js
+game/entities/chest-boats.js
+# the odds and ends: spectral arrows, tridents, sponges, powder snow, pigs, furnace minecarts, armor stands
+game/items/spectral-arrows.js
+game/render/glowing-outline.js
+game/items/enchanted-golden-apple.js
+game/items/trident.js
+game/blocks/sponges.js
+game/blocks/powder-snow.js
+game/mobs/pig-riding.js
+game/entities/furnace-minecart.js
+game/mobs/armor-stand.js
+game/world/nether/nether-gold-ore.js
